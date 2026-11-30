@@ -47,7 +47,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.0.0"
+          "text": "1.0.2"
         },
         {
           "class": "DepictionTableTextView",
