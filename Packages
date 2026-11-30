@@ -406,12 +406,12 @@ SileoDepiction: https://temple002.github.io/zhuifeng/depictions/nobgalbum.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/nobgalbum.html
 Architecture: iphoneos-arm64
 Version: 1.0.2
-Installed-Size: 440
+Installed-Size: 472
 Filename: debs/com.zhuifeng.nobgalbumaccess_1.0.2_iphoneos-arm64.deb
-Size: 59488
-MD5sum: 2c7dc2a98e1d5e3867be92f4cd8e70c8
-SHA1: 72f4c9adef053262cae5e50c74a25af7a05f2c25
-SHA256: b840c889a3ccf31c825cfa2608a29ccf3e468aa38f8e70e2d17552ed48fac8d7
+Size: 48492
+MD5sum: 844fe0c1583ad19162d1a2b963ed65d3
+SHA1: c53b4bcb1af0e3c4a32d7b8d6965b26570574c54
+SHA256: 7f849449a604cfb41a17d6aba7e24990fc81fbd35ab323a25d3fac9e72bf9e1e
 
 Package: com.zhuifeng.nobgalbumaccess
 Name: 禁止后台读取相册-RootHide
@@ -425,9 +425,9 @@ SileoDepiction: https://temple002.github.io/zhuifeng/depictions/nobgalbum.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/nobgalbum.html
 Architecture: iphoneos-arm64e
 Version: 1.0.2
-Installed-Size: 440
+Installed-Size: 472
 Filename: debs/com.zhuifeng.nobgalbumaccess_1.0.2_iphoneos-arm64e.deb
-Size: 58690
-MD5sum: 6e462aea72316c0ebbbc64b5575c8b8a
-SHA1: 3fe8f50312413f2f148cd1f720db2a2dbe528adf
-SHA256: e13e2ca2bacc78e63799480e7e9868078a06fa1105d1fc5c1cac16392c90c1bc
+Size: 48504
+MD5sum: 50a74267e73005e8b7c41346e3f979ff
+SHA1: b2c4ba69cc937bfb3eb83e134df23c137f7afd2e
+SHA256: bd663b451f543f2211dc4714ac6e3bbeea3884ad6adb2604216639609e9cc160
