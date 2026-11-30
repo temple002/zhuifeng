@@ -47,7 +47,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.4.6"
+          "text": "1.4.7"
         },
         {
           "class": "DepictionTableTextView",
@@ -70,6 +70,18 @@
       "class": "DepictionStackView",
       "tabname": "更新记录",
       "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "v1.4.7",
+          "text": "2026-11-30"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 开启前会先确认机型是否支持「边连 Wi-Fi 边开热点」，不支持的（iPhone X 及更早机型）会直接提示，不再出现开了没网、设备连上就掉线的情况\n- 提示里直接给出可用方案：断开 Wi-Fi 使用「自动」模式，或插卡切换为「蜂窝 + VPN」/「仅移动数据」"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionTableTextView",
           "title": "v1.4.6",
