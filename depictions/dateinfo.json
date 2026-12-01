@@ -35,7 +35,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.4.0"
+          "text": "1.4.1"
         },
         {
           "class": "DepictionTableTextView",
@@ -58,6 +58,18 @@
       "class": "DepictionStackView",
       "tabname": "更新记录",
       "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "v1.4.1",
+          "text": "2026-12-01"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复跨日后日期仍停留在前一天的问题，日期、农历与星期到点跟着变\n- 节假日数据改用多路国内源自动兜底，加载更快，某个源不可用时也能出结果\n- **城市搜索支持全国区县**，不用再写上级城市；新增胶囊标签式「最近选择」，常看的城市一键切换\n- 修复打开设置页偶发闪退；选完城市立即刷新并平滑返回"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionTableTextView",
           "title": "v1.4.0",
