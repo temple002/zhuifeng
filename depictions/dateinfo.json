@@ -35,7 +35,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.4.1"
+          "text": "1.4.2"
         },
         {
           "class": "DepictionTableTextView",
@@ -58,6 +58,18 @@
       "class": "DepictionStackView",
       "tabname": "更新记录",
       "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "v1.4.2",
+          "text": "2026-12-01"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **支持彩云天气**：可在设置中选用彩云数据源，填入自己的 Token 即可，实况、预报与空气质量取自彩云\n- 优化体验：细节交互与显示调整，整体更顺手"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionTableTextView",
           "title": "v1.4.1",
