@@ -35,7 +35,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.4.2"
+          "text": "1.4.3"
         },
         {
           "class": "DepictionTableTextView",
@@ -58,6 +58,18 @@
       "class": "DepictionStackView",
       "tabname": "更新记录",
       "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "v1.4.3",
+          "text": "2026-12-01"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- **气泡顶部重新设计**：日期改为居中双行，第一行是大字号「11月30日 周一」，第二行是「时分秒 · 农历」，时间在前、农历在后，视觉重心更稳\n- **节假日倒计时改为圆角毛玻璃卡片**：四个假期嵌在独立卡片里，不再和日期挤在同一片区域\n- **新增上滑收起**：气泡打开后直接往上滑即可收起，设置里可以开关这个手势\n- 字号重新分级：月日与星期统一为最大一级，时分秒与天气状态各降一档，星期的颜色比月日浅一层，主次一眼分得清\n- 节假日两行之间改用固定中线的竖线分隔，两行严格垂直对齐，不再随字数左右飘\n- 天气图标加了柔和的轮廓阴影，未来三天温差条按整数温度对齐并加淡投影；空气质量文字与温差对齐，前面的小圆点也有微弱阴影\n- 气泡整体高度与顶部行距收紧，同样的信息占更少的空间"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionTableTextView",
           "title": "v1.4.2",
