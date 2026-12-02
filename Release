@@ -6,16 +6,16 @@ Codename: zhuifeng
 Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 追风 iOS 越狱源 (RootHide)
-Date: Wed, 02 Dec 2026 19:05:47 +0800
+Date: Wed, 02 Dec 2026 19:11:20 +0800
 MD5Sum:
  9f9d3a66eecd53dea68e814d6c936450 35982 Packages
- 09aaaae6b00df03ad2abe0b9c457bfb6 6661 Packages.gz
+ 03c4519ac64775e70fe8acc88fb16619 6661 Packages.gz
  d04a9be823908d175b6012241564e95e 6528 Packages.bz2
 SHA1:
  928e8c3831452b2be09b69e71d4aa2d4cc9e330c 35982 Packages
- d127cea08f51fac3819c7c4998d170dcc3563401 6661 Packages.gz
+ a7b5a77b5a04fdd86c62d67df61ccb5a85404156 6661 Packages.gz
  0ef8cde33357030d4290489dba0df00a58abec89 6528 Packages.bz2
 SHA256:
  f49a1dd9959f325184169b422d1dc9d3b680a079a57731e04bd804df8d9948c5 35982 Packages
- 506228dc79d378e43e28020fed53595033c7a690001dd12c9eeca86f6acec887 6661 Packages.gz
+ 0893e8965df9fe7d573678a5c38f7b6a5cba1bd7c4e4c53f28f096cc262cb568 6661 Packages.gz
  9325b01d09c88e55aca0534457b6b86d0fe8aea4688234d9d80575f82871edaa 6528 Packages.bz2
