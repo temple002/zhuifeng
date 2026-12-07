@@ -47,7 +47,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.4.9"
+          "text": "1.4.10"
         },
         {
           "class": "DepictionTableTextView",
@@ -70,6 +70,18 @@
       "class": "DepictionStackView",
       "tabname": "更新记录",
       "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "v1.4.10",
+          "text": "2026-12-07"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 修复某些机型 Wi-Fi 无法共享的问题"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionTableTextView",
           "title": "v1.4.9",
