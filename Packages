@@ -1040,6 +1040,44 @@ MD5sum: 250f7e97b55b8c706240d37ad076ec0b
 SHA1: 25fba67bd8f67155f75d3a24400f8ace430194cf
 SHA256: 2c33ead2663871e342856878a8924e8a664750c21cf19d9a2a95558a63e5f6f5
 
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64
+Version: 1.5.6
+Installed-Size: 1688
+Filename: debs/com.zhuifeng.dateinfo_1.5.6_iphoneos-arm64.deb
+Size: 284472
+MD5sum: 42518ce9df42cb7e6a6552055520eeda
+SHA1: 60be9755ae9d3a35c817b00647491d7351408ea1
+SHA256: 93ee918acccf8de694d70411c28d0d07e5e4bab7b61e76da20d01de2fc533d26
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊-RootHide
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64e
+Version: 1.5.6
+Installed-Size: 1688
+Filename: debs/com.zhuifeng.dateinfo_1.5.6_iphoneos-arm64e.deb
+Size: 284822
+MD5sum: c6b11920c82742a24ba763329037a24d
+SHA1: a4f173fc313caede749aefce60953c26887eb2f0
+SHA256: 66ec4503457b866386ce3e0f5e1cc05ba2c6750b63ca49d286f23bfd5c3a71e6
+
 Package: com.zhuifeng.nobgalbumaccess
 Name: 禁止后台读取相册
 Description: 禁止指定 App 在后台读取相册
