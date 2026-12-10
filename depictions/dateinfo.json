@@ -35,7 +35,7 @@
         {
           "class": "DepictionTableTextView",
           "title": "版本",
-          "text": "1.5.6"
+          "text": "1.5.7"
         },
         {
           "class": "DepictionTableTextView",
@@ -58,6 +58,18 @@
       "class": "DepictionStackView",
       "tabname": "更新记录",
       "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "v1.5.7",
+          "text": "2026-12-10"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 天气新增自动定位：开启后无需手动填写城市，自动显示当前位置的天气，优先精确到区县\n- 设置中可随时在「自动定位」与「手动选择城市」之间切换，点当前城市即可切回手动模式\n- 天气卡片与三天预报标签支持字号自适应，城市名或温度范围较长时也不会挤压变形\n- 定位失败时自动退回手动城市，弱网或未授权定位的情况下依然能正常显示天气，定位只在需要时触发，日常更省电\n"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
         {
           "class": "DepictionTableTextView",
           "title": "v1.5.6",
