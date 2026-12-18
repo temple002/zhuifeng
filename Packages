@@ -95,6 +95,82 @@ MD5sum: ed8181aaf68bb751e7a7a22ebc496dc3
 SHA1: ffb77244f246a65a2845d7c848b936db131b4b18
 SHA256: 37ef0e103b6f495edcf728ad99097a6e96e8fcabf09832d6ccac784fe1c49500
 
+Package: com.hm.camera720p
+Name: 720p录像
+Description: 在相机录像模式顶部快速切换 720p 30fps / 60fps 录像分辨率
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/camera720p/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/camera720p.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/camera720p.html
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 368
+Filename: debs/com.hm.camera720p_1.1.0_iphoneos-arm64.deb
+Size: 24792
+MD5sum: e6a9f62e33c2451bfb22edaa47115d7e
+SHA1: 74a8eb1277758042ce6f86c595e2f441e8a3c6d2
+SHA256: 50c7691e308e19f9d1224c77fac8731e00511f3771ff72bed93adc64a00d2927
+
+Package: com.hm.camera720p
+Name: 720p录像-Roothide
+Description: 在相机录像模式顶部快速切换 720p 30fps / 60fps 录像分辨率
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/camera720p/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/camera720p.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/camera720p.html
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Installed-Size: 368
+Filename: debs/com.hm.camera720p_1.1.0_iphoneos-arm64e.deb
+Size: 24730
+MD5sum: 78fe5dce8d550dca661fd9d540526aa2
+SHA1: 509b63e4a09b3ba56e2da90c4a4c88e9767194d0
+SHA256: 56c1c008547df5c2e2ed22187f97989cfce0f58defdc7b7cba71771bae28b472
+
+Package: com.hm.locktimecontrol
+Name: LockTimeControl
+Description: 在控制中心快捷切换自动锁定时间（2 分钟 / 3 分钟 / 5 分钟 / 永不），纯事件驱动，零后台耗电。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Control Center (Modules)
+Depends: firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://temple002.github.io/zhuifeng/depictions/locktimecontrol/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/locktimecontrol.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/locktimecontrol.html
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 260
+Filename: debs/com.hm.locktimecontrol_1.0.0_iphoneos-arm64.deb
+Size: 39670
+MD5sum: 685fe10b9b29f2c71d340e1b9c6c9937
+SHA1: ff608b04fbf622dda5ac619b9b8d60bfa64cbcfd
+SHA256: fbe17ba7ce7c81b4e970e899aa9a22b92a9341c0b6ef2b1354a1f68b15cee307
+
+Package: com.hm.locktimecontrol
+Name: LockTimeControl-Roothide
+Description: 在控制中心快捷切换自动锁定时间（2 分钟 / 3 分钟 / 5 分钟 / 永不），纯事件驱动，零后台耗电。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Control Center (Modules)
+Depends: firmware (>= 15.0), com.opa334.ccsupport
+Icon: https://temple002.github.io/zhuifeng/depictions/locktimecontrol/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/locktimecontrol.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/locktimecontrol.html
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 244
+Filename: debs/com.hm.locktimecontrol_1.0.0_iphoneos-arm64e.deb
+Size: 39798
+MD5sum: f17638070c3b800772d0c6cd0f2638e9
+SHA1: a5eee0c8786199de0275adb97f143f25e6cb27fb
+SHA256: fda2d1f2dd0a9ebf2306bb70ab76f63d1c43f456367237a65a77c48a3ae95212
+
 Package: com.mtac.ampere
 Name: Ampere魔改版
 Description: iOS 16 Style Battery Indicator

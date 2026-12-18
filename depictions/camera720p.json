@@ -1,0 +1,93 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "tintColor": "#FFD60A",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionImageView",
+          "URL": "https://temple002.github.io/zhuifeng/depictions/camera720p/screen-01.png",
+          "width": 348,
+          "height": 146,
+          "cornerRadius": 12,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "# 720p录像\n\n*在相机「视频」模式顶部直接切换 720P 30 帧 / 60 帧，不用退出相机去设置里翻分辨率。*\n\n**⚠️ 测试说明：本插件仅在 iPhone 13 Pro（iOS 15）上测试通过，其他机型或系统版本尚未验证。**\n\n## 🆓 免费使用\n\n本插件**完全免费**，无内购、无激活门槛、无功能限制，可自由安装使用。\n\n## ✨ 核心功能\n\n- **顶部切换画质**：在相机「视频」模式下点击顶部画质标签，可在 高清(1080p) → 4K → 720P 之间循环切换；原有的 1080p 与 4K 选项照常可用。\n- **720P 帧率切换**：切到 720P 后点击帧率标签，在 30fps 与 60fps 之间切换。\n- **ProRes 不冲突**：开启 ProRes 录像时自动放行，不影响系统原有的分辨率与格式行为。\n- **设置页总开关**：设置里提供「启用 720p 录像切换」开关，关掉即恢复相机原始行为。\n- **即时生效**：设置页改动实时生效，无需注销或重启设备。\n\n## 📱 系统与越狱兼容\n\n- 面向 **iOS 15** 开发，仅在 iPhone 13 Pro（iOS 15）上测试通过。\n- 提供 Rootless（`arm64`）与 RootHide（`arm64e`）两种安装包，请在 Sileo 中选择与自己越狱环境对应的版本。\n- 注入范围：系统相机 App（Camera）。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://temple002.github.io/zhuifeng/depictions/camera720p/icon.png",
+          "width": 512,
+          "height": 512,
+          "cornerRadius": 51,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "zhuifeng / 追风"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.1.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "兼容",
+          "text": "iOS 15 · 仅 iPhone 13 Pro 测试通过"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "安装包",
+          "text": "iphoneos-arm64 · iphoneos-arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Rootless / RootHide"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "依赖",
+          "text": "preferenceloader · MobileSubstrate / ElleKit"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新记录",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "v1.1.0",
+          "text": "2026-12-18"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 首个版本：支持 720p 30fps / 60fps 录像切换"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        }
+      ]
+    }
+  ]
+}

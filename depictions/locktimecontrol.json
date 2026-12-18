@@ -1,0 +1,93 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.4",
+  "tintColor": "#0A84FF",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "详情",
+      "views": [
+        {
+          "class": "DepictionImageView",
+          "URL": "https://temple002.github.io/zhuifeng/depictions/locktimecontrol/screen-01.png",
+          "width": 390,
+          "height": 396,
+          "cornerRadius": 16,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "# LockTimeControl\n\n*把「自动锁定」放进控制中心，下拉一点就能在 2 分钟、3 分钟、5 分钟和永不之间切换，不用再进「设置 → 显示与亮度 → 自动锁定」。*\n\n**⚠️ 测试说明：本插件仅在 iPhone 13 Pro（iOS 15）上测试通过，其他机型或系统版本尚未验证。**\n\n## 🆓 免费使用\n\n本插件**完全免费**，无内购、无激活门槛、无功能限制，可自由安装使用。\n\n## ✨ 核心功能\n\n- **控制中心快捷模块**：在控制中心添加「自动锁定」模块（依赖 CCSupport），图标下方直接显示当前生效的时长。\n- **四种时长一键切换**：展开菜单选择 2 分钟、3 分钟、5 分钟或永不，当前选项带 ✓ 标记。\n- **轻点快速切换**：未展开时轻点模块，即可在「永不」和上一次的限时时长之间来回切换。\n- **记住上次时长**：从限时切到永不后再切回来，会恢复你上一次选的分钟数。\n- **适配低电量模式**：低电量模式会把自动锁定限制为 30 秒，模块标题会提示「低电量模式」，并显示实际生效的时长。\n- **与系统设置同步**：在系统设置里修改自动锁定，控制中心图标和菜单会跟着更新。\n\n## 🔋 省电\n\n- 纯事件驱动：只在模块界面出现时监听系统设置变化通知，没有任何后台定时器或轮询。\n- 直接调用系统 `ManagedConfiguration` 框架读写自动锁定设置，不驻留常驻进程。\n\n## 📱 系统与越狱兼容\n\n- 面向 **iOS 15** 开发，仅在 iPhone 13 Pro（iOS 15）上测试通过。\n- 需要安装 `CCSupport`（控制中心插件支持库）。\n- 提供 Rootless（`arm64`）与 RootHide（`arm64e`）两种安装包，请在 Sileo 中选择与自己越狱环境对应的版本。",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSpacerView",
+          "spacing": 8
+        },
+        {
+          "class": "DepictionImageView",
+          "URL": "https://temple002.github.io/zhuifeng/depictions/locktimecontrol/icon.png",
+          "width": 512,
+          "height": 512,
+          "cornerRadius": 51,
+          "alignment": 1
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "作者",
+          "text": "zhuifeng / 追风"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "版本",
+          "text": "1.0.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "兼容",
+          "text": "iOS 15 · 仅 iPhone 13 Pro 测试通过"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "安装包",
+          "text": "iphoneos-arm64 · iphoneos-arm64e"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "越狱环境",
+          "text": "Rootless / RootHide"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "依赖",
+          "text": "firmware (>= 15.0) · CCSupport"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新记录",
+      "views": [
+        {
+          "class": "DepictionTableTextView",
+          "title": "v1.0.0",
+          "text": "2026-12-18"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 首个版本：在控制中心快捷切换自动锁定时间（2 分钟 / 3 分钟 / 5 分钟 / 永不）"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        }
+      ]
+    }
+  ]
+}
