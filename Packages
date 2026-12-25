@@ -937,6 +937,44 @@ Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
 SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 Architecture: iphoneos-arm64
+Version: 1.5.10
+Installed-Size: 1904
+Filename: debs/com.zhuifeng.dateinfo_1.5.10_iphoneos-arm64.deb
+Size: 308150
+MD5sum: 2e791d1473cd14e0bc2fcaf13a25c889
+SHA1: a10d3e4494319884ed339ed5015440cac5602a71
+SHA256: e765e0b1ba2a3571b0d8af2b0c018198392ded769f9a7b1aa76e109b95b0ea5b
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊-RootHide
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64e
+Version: 1.5.10
+Installed-Size: 1904
+Filename: debs/com.zhuifeng.dateinfo_1.5.10_iphoneos-arm64e.deb
+Size: 308136
+MD5sum: 45ec978d14c8b6f31fb19e98071cf86b
+SHA1: 25a7b81ecc35075e143c29d7f4dbd5826c18a8f7
+SHA256: 07023ccf6d8dbbbfda1a80532d603fddab4f9566a646f1a957ef88e2977897fa
+
+Package: com.zhuifeng.dateinfo
+Name: 快捷时间胶囊
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Maintainer: zhuifeng
+Author: zhuifeng
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+Architecture: iphoneos-arm64
 Version: 1.5.1
 Installed-Size: 1420
 Filename: debs/com.zhuifeng.dateinfo_1.5.1_iphoneos-arm64.deb
